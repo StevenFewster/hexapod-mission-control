@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "typecheck": "tsc -b",
     "format": "prettier --write .",
-    "test": "vitest",
+    "test": "npx lint-staged && npm run test:run",
     "test:run": "vitest run",
     "prepare": "husky"
   },
